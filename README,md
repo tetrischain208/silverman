@@ -1,0 +1,11 @@
+# Solana Memecoin Landing
+
+1. Install:
+   npm install
+
+2. Dev:
+   npm run dev
+   Open http://localhost:3000
+
+3. Edit CONFIG in src/pages/index.tsx to set your token name, ticker, contract, and embed URLs (Dexscreener pair).
+# landing-page-silverman
